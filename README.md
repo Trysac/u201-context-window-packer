@@ -1,7 +1,6 @@
 # context-window-packer
 
-[![PyPI version](https://img.shields.io/pypi/v/trysac-context-window-packer)](https://pypi.org/project/trysac-context-window-packer/)
-[![License: MIT](https://img.shields.io/pypi/l/trysac-context-window-packer)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![CI](https://github.com/Trysac/u201-context-window-packer/actions/workflows/ci.yml/badge.svg)](https://github.com/Trysac/u201-context-window-packer/actions/workflows/ci.yml)
 
 Pack messages and documents into an LLM context window by priority, keep pinned items and input order, and truncate safely at word and code fence boundaries
@@ -16,10 +15,12 @@ items, keeps the original order and truncates only at safe boundaries with a vis
 
 ## Install
 
+Not published to PyPI yet. Install it from GitHub:
+
 ```sh
-pip install trysac-context-window-packer
+pip install "git+https://github.com/Trysac/u201-context-window-packer"
 # or
-uv add trysac-context-window-packer
+uv add "git+https://github.com/Trysac/u201-context-window-packer"
 ```
 
 Requires Python 3.10 or newer. No runtime dependencies.
